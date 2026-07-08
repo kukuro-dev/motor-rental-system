@@ -1,0 +1,969 @@
+DEBUG - 2025-10-24 10:22:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:03:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:03:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:04:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:12:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:12:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:13:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:13:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:13:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:13:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:13:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:21:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:21:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:22:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:22:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:22:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:25:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:38:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:39:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:40:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:41:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:48:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:48:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:48:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:48:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:48:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:49:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:49:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:50:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:50:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:52:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 12:53:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:12:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:12:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:12:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:12:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:12:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:14:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:14:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:14:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:14:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:14:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:14:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:15:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:15:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:15:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:15:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:16:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:16:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:16:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:16:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:17:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:17:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:17:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:18:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:18:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:19:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:19:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:22:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:22:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:24:13 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/rent]
+in APPPATH\Views\tourist\rent.php on line 71.
+ 1 APPPATH\Views\tourist\rent.php(71): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php', 71)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/rent', [], true)
+ 5 APPPATH\Controllers\TouristController.php(47): view('tourist/rent', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->rent()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:24:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:24:21 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/rent]
+in APPPATH\Views\tourist\rent.php on line 71.
+ 1 APPPATH\Views\tourist\rent.php(71): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php', 71)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/rent', [], true)
+ 5 APPPATH\Controllers\TouristController.php(47): view('tourist/rent', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->rent()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:24:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:24:59 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/rent]
+in APPPATH\Views\tourist\rent.php on line 71.
+ 1 APPPATH\Views\tourist\rent.php(71): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php', 71)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/rent', [], true)
+ 5 APPPATH\Controllers\TouristController.php(47): view('tourist/rent', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->rent()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:27:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:27:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:27:44 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/rent]
+in APPPATH\Views\tourist\rent.php on line 71.
+ 1 APPPATH\Views\tourist\rent.php(71): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php', 71)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/rent', [], true)
+ 5 APPPATH\Controllers\TouristController.php(47): view('tourist/rent', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->rent()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-24 13:28:51 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/rent]
+in APPPATH\Views\tourist\rent.php on line 70.
+ 1 APPPATH\Views\tourist\rent.php(70): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php', 70)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/rent', [], true)
+ 5 APPPATH\Controllers\TouristController.php(47): view('tourist/rent', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->rent()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:28:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:28:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:28:55 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/rent]
+in APPPATH\Views\tourist\rent.php on line 70.
+ 1 APPPATH\Views\tourist\rent.php(70): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php', 70)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/rent', [], true)
+ 5 APPPATH\Controllers\TouristController.php(47): view('tourist/rent', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->rent()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-24 13:29:22 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/rent]
+in APPPATH\Views\tourist\rent.php on line 66.
+ 1 APPPATH\Views\tourist\rent.php(66): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php', 66)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/rent', [], true)
+ 5 APPPATH\Controllers\TouristController.php(47): view('tourist/rent', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->rent()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-24 13:29:23 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/rent]
+in APPPATH\Views\tourist\rent.php on line 66.
+ 1 APPPATH\Views\tourist\rent.php(66): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php', 66)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/rent', [], true)
+ 5 APPPATH\Controllers\TouristController.php(47): view('tourist/rent', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->rent()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-24 13:31:14 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/rent]
+in APPPATH\Views\tourist\rent.php on line 66.
+ 1 APPPATH\Views\tourist\rent.php(66): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php', 66)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/rent', [], true)
+ 5 APPPATH\Controllers\TouristController.php(47): view('tourist/rent', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->rent()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:33:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:33:04 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/rent]
+in APPPATH\Views\tourist\rent.php on line 11.
+ 1 APPPATH\Views\tourist\rent.php(11): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php', 11)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/rent', [], true)
+ 5 APPPATH\Controllers\TouristController.php(47): view('tourist/rent', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->rent()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:33:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:33:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:33:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:33:08 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/rent]
+in APPPATH\Views\tourist\rent.php on line 11.
+ 1 APPPATH\Views\tourist\rent.php(11): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php', 11)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/rent', [], true)
+ 5 APPPATH\Controllers\TouristController.php(47): view('tourist/rent', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->rent()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:34:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:34:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:34:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:34:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:34:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:34:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:35:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:35:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:35:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:37:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:37:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:37:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:37:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:37:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:37:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:37:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:37:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:37:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:38:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:41:34 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/rent]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 APPPATH\Views\layout\tourist-header.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 5 APPPATH\Views\tourist\rent.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 6 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php')
+ 7 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/rent', [], true)
+ 9 APPPATH\Controllers\TouristController.php(47): view('tourist/rent', [...])
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->rent()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:41:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:41:36 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/dashboard]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 APPPATH\Views\layout\tourist-header.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 5 APPPATH\Views\tourist\tourist-dashboard.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 6 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\tourist-dashboard.php')
+ 7 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/tourist-dashboard', [], true)
+ 9 APPPATH\Controllers\TouristController.php(18): view('tourist/tourist-dashboard')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->dashboard()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:41:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:41:38 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/dashboard]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 APPPATH\Views\layout\tourist-header.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 5 APPPATH\Views\tourist\tourist-dashboard.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 6 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\tourist-dashboard.php')
+ 7 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/tourist-dashboard', [], true)
+ 9 APPPATH\Controllers\TouristController.php(18): view('tourist/tourist-dashboard')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->dashboard()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:41:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:41:38 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/view-rental]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 APPPATH\Views\layout\tourist-header.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 5 APPPATH\Views\tourist\view-rental.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 6 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\view-rental.php')
+ 7 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/view-rental', [], true)
+ 9 APPPATH\Controllers\TouristController.php(179): view('tourist/view-rental', [...])
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->viewRentals()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:41:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:41:39 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/dashboard]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 APPPATH\Views\layout\tourist-header.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 5 APPPATH\Views\tourist\tourist-dashboard.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 6 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\tourist-dashboard.php')
+ 7 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/tourist-dashboard', [], true)
+ 9 APPPATH\Controllers\TouristController.php(18): view('tourist/tourist-dashboard')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->dashboard()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:41:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:41:39 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/dashboard]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 APPPATH\Views\layout\tourist-header.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 5 APPPATH\Views\tourist\tourist-dashboard.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 6 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\tourist-dashboard.php')
+ 7 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/tourist-dashboard', [], true)
+ 9 APPPATH\Controllers\TouristController.php(18): view('tourist/tourist-dashboard')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->dashboard()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:41:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:41:40 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/dashboard]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 APPPATH\Views\layout\tourist-header.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 5 APPPATH\Views\tourist\tourist-dashboard.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 6 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\tourist-dashboard.php')
+ 7 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/tourist-dashboard', [], true)
+ 9 APPPATH\Controllers\TouristController.php(18): view('tourist/tourist-dashboard')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->dashboard()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:41:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:41:40 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/dashboard]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 APPPATH\Views\layout\tourist-header.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 5 APPPATH\Views\tourist\tourist-dashboard.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 6 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\tourist-dashboard.php')
+ 7 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/tourist-dashboard', [], true)
+ 9 APPPATH\Controllers\TouristController.php(18): view('tourist/tourist-dashboard')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->dashboard()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-24 13:41:41 --> Error: Cannot use object of type stdClass as array
+[Method: GET, Route: tourist/rent-motor/MRID0001]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 SYSTEMPATH\View\View.php(226): include()
+ 2 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 4 APPPATH\Views\tourist\rent-motor.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 5 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent-motor.php')
+ 6 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 7 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/rent-motor', [], true)
+ 8 APPPATH\Controllers\TouristController.php(69): view('tourist/rent-motor', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->rentMotor('MRID0001')
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:41:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:41:41 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/dashboard]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 APPPATH\Views\layout\tourist-header.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 5 APPPATH\Views\tourist\tourist-dashboard.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 6 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\tourist-dashboard.php')
+ 7 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/tourist-dashboard', [], true)
+ 9 APPPATH\Controllers\TouristController.php(18): view('tourist/tourist-dashboard')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->dashboard()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:41:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:41:42 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/dashboard]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 APPPATH\Views\layout\tourist-header.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 5 APPPATH\Views\tourist\tourist-dashboard.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 6 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\tourist-dashboard.php')
+ 7 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/tourist-dashboard', [], true)
+ 9 APPPATH\Controllers\TouristController.php(18): view('tourist/tourist-dashboard')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->dashboard()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-24 13:41:42 --> Error: Cannot use object of type stdClass as array
+[Method: GET, Route: tourist/rent-motor/MRID0003]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 SYSTEMPATH\View\View.php(226): include()
+ 2 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 4 APPPATH\Views\tourist\rent-motor.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 5 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent-motor.php')
+ 6 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 7 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/rent-motor', [], true)
+ 8 APPPATH\Controllers\TouristController.php(69): view('tourist/rent-motor', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->rentMotor('MRID0003')
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:41:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:41:42 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/dashboard]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 APPPATH\Views\layout\tourist-header.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 5 APPPATH\Views\tourist\tourist-dashboard.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 6 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\tourist-dashboard.php')
+ 7 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/tourist-dashboard', [], true)
+ 9 APPPATH\Controllers\TouristController.php(18): view('tourist/tourist-dashboard')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->dashboard()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:41:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:41:43 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/view-rental]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 APPPATH\Views\layout\tourist-header.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 5 APPPATH\Views\tourist\view-rental.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 6 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\view-rental.php')
+ 7 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/view-rental', [], true)
+ 9 APPPATH\Controllers\TouristController.php(179): view('tourist/view-rental', [...])
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->viewRentals()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:41:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:41:43 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/dashboard]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 APPPATH\Views\layout\tourist-header.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 5 APPPATH\Views\tourist\tourist-dashboard.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 6 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\tourist-dashboard.php')
+ 7 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/tourist-dashboard', [], true)
+ 9 APPPATH\Controllers\TouristController.php(18): view('tourist/tourist-dashboard')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->dashboard()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:41:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:41:43 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/view-rental]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 APPPATH\Views\layout\tourist-header.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 5 APPPATH\Views\tourist\view-rental.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 6 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\view-rental.php')
+ 7 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/view-rental', [], true)
+ 9 APPPATH\Controllers\TouristController.php(179): view('tourist/view-rental', [...])
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->viewRentals()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:41:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:41:44 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/view-rental]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 APPPATH\Views\layout\tourist-header.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 5 APPPATH\Views\tourist\view-rental.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 6 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\view-rental.php')
+ 7 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/view-rental', [], true)
+ 9 APPPATH\Controllers\TouristController.php(179): view('tourist/view-rental', [...])
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->viewRentals()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:41:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:41:44 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/view-rental]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 APPPATH\Views\layout\tourist-header.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 5 APPPATH\Views\tourist\view-rental.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 6 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\view-rental.php')
+ 7 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/view-rental', [], true)
+ 9 APPPATH\Controllers\TouristController.php(179): view('tourist/view-rental', [...])
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->viewRentals()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:41:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:41:44 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/dashboard]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 APPPATH\Views\layout\tourist-header.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 5 APPPATH\Views\tourist\tourist-dashboard.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 6 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\tourist-dashboard.php')
+ 7 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/tourist-dashboard', [], true)
+ 9 APPPATH\Controllers\TouristController.php(18): view('tourist/tourist-dashboard')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->dashboard()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:41:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:41:44 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/view-rental]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 APPPATH\Views\layout\tourist-header.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 5 APPPATH\Views\tourist\view-rental.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 6 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\view-rental.php')
+ 7 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/view-rental', [], true)
+ 9 APPPATH\Controllers\TouristController.php(179): view('tourist/view-rental', [...])
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->viewRentals()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:41:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:41:45 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/dashboard]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 APPPATH\Views\layout\tourist-header.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 5 APPPATH\Views\tourist\tourist-dashboard.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 6 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\tourist-dashboard.php')
+ 7 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/tourist-dashboard', [], true)
+ 9 APPPATH\Controllers\TouristController.php(18): view('tourist/tourist-dashboard')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->dashboard()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:41:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:41:45 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/view-rental]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 APPPATH\Views\layout\tourist-header.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 5 APPPATH\Views\tourist\view-rental.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 6 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\view-rental.php')
+ 7 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/view-rental', [], true)
+ 9 APPPATH\Controllers\TouristController.php(179): view('tourist/view-rental', [...])
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->viewRentals()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:41:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:41:46 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/dashboard]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 APPPATH\Views\layout\tourist-header.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 5 APPPATH\Views\tourist\tourist-dashboard.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 6 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\tourist-dashboard.php')
+ 7 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/tourist-dashboard', [], true)
+ 9 APPPATH\Controllers\TouristController.php(18): view('tourist/tourist-dashboard')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->dashboard()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:41:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:41:46 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/view-rental]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 APPPATH\Views\layout\tourist-header.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 5 APPPATH\Views\tourist\view-rental.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 6 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\view-rental.php')
+ 7 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/view-rental', [], true)
+ 9 APPPATH\Controllers\TouristController.php(179): view('tourist/view-rental', [...])
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->viewRentals()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:41:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:41:46 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/dashboard]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 APPPATH\Views\layout\tourist-header.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 5 APPPATH\Views\tourist\tourist-dashboard.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 6 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\tourist-dashboard.php')
+ 7 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/tourist-dashboard', [], true)
+ 9 APPPATH\Controllers\TouristController.php(18): view('tourist/tourist-dashboard')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->dashboard()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:41:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:41:46 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/view-rental]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 APPPATH\Views\layout\tourist-header.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 5 APPPATH\Views\tourist\view-rental.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 6 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\view-rental.php')
+ 7 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/view-rental', [], true)
+ 9 APPPATH\Controllers\TouristController.php(179): view('tourist/view-rental', [...])
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->viewRentals()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:41:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:41:47 --> ErrorException: Undefined variable $motor
+[Method: GET, Route: tourist/dashboard]
+in APPPATH\Views\layout\tourist-header.php on line 10.
+ 1 APPPATH\Views\layout\tourist-header.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $motor', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\layout\\tourist-header.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-header', null, true)
+ 5 APPPATH\Views\tourist\tourist-dashboard.php(1): CodeIgniter\View\View->include('layout/tourist-header')
+ 6 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\tourist-dashboard.php')
+ 7 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/tourist-dashboard', [], true)
+ 9 APPPATH\Controllers\TouristController.php(18): view('tourist/tourist-dashboard')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->dashboard()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:41:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:43:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:43:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:46:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:46:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:46:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:47:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:47:43 --> ErrorException: Undefined property: stdClass::$model
+[Method: GET, Route: tourist/rent]
+in APPPATH\Views\tourist\rent.php on line 21.
+ 1 APPPATH\Views\tourist\rent.php(21): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$model', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php', 21)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/rent', [], true)
+ 5 APPPATH\Controllers\TouristController.php(47): view('tourist/rent', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->rent()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-24 13:48:34 --> ErrorException: Undefined property: stdClass::$model
+[Method: GET, Route: tourist/rent]
+in APPPATH\Views\tourist\rent.php on line 94.
+ 1 APPPATH\Views\tourist\rent.php(94): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$model', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php', 94)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/rent', [], true)
+ 5 APPPATH\Controllers\TouristController.php(47): view('tourist/rent', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->rent()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-24 13:49:00 --> ErrorException: Undefined property: stdClass::$model
+[Method: GET, Route: tourist/rent]
+in APPPATH\Views\tourist\rent.php on line 94.
+ 1 APPPATH\Views\tourist\rent.php(94): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$model', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php', 94)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/rent', [], true)
+ 5 APPPATH\Controllers\TouristController.php(47): view('tourist/rent', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->rent()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:52:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:52:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:52:06 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: tourist/rent]
+in APPPATH\Views\tourist\rent.php on line 11.
+ 1 APPPATH\Views\tourist\rent.php(11): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php', 11)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/rent', [], true)
+ 5 APPPATH\Controllers\TouristController.php(47): view('tourist/rent', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->rent()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:54:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:54:48 --> ErrorException: Undefined property: stdClass::$image_name
+[Method: GET, Route: tourist/rent]
+in APPPATH\Views\tourist\rent.php on line 63.
+ 1 APPPATH\Views\tourist\rent.php(63): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$image_name', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php', 63)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/rent', [], true)
+ 5 APPPATH\Controllers\TouristController.php(47): view('tourist/rent', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->rent()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 13:54:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 13:54:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 13:54:54 --> ErrorException: Undefined property: stdClass::$image_name
+[Method: GET, Route: tourist/rent]
+in APPPATH\Views\tourist\rent.php on line 63.
+ 1 APPPATH\Views\tourist\rent.php(63): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$image_name', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php', 63)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/rent', [], true)
+ 5 APPPATH\Controllers\TouristController.php(47): view('tourist/rent', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->rent()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-24 13:57:14 --> ErrorException: Undefined property: stdClass::$brand
+[Method: GET, Route: tourist/rent-motor/MRID0001]
+in APPPATH\Views\tourist\rent-motor.php on line 85.
+ 1 APPPATH\Views\tourist\rent-motor.php(85): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$brand', 'C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent-motor.php', 85)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent-motor.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/rent-motor', [], true)
+ 5 APPPATH\Controllers\TouristController.php(69): view('tourist/rent-motor', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->rentMotor('MRID0001')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-24 13:59:37 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layout/tourist-footer.php"
+[Method: GET, Route: tourist/rent]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout/tourist-footer.php')
+ 2 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/tourist-footer', null, true)
+ 3 APPPATH\Views\tourist\rent.php(142): CodeIgniter\View\View->include('layout/tourist-footer')
+ 4 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php')
+ 5 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/rent', [], true)
+ 7 APPPATH\Controllers\TouristController.php(47): view('tourist/rent', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->rent()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 14:07:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:07:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:07:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:07:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:07:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:07:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:07:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:07:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:07:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:07:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:07:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:08:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-24 14:09:25 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layout/user-footer.php"
+[Method: GET, Route: tourist/rent]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout/user-footer.php')
+ 2 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('layout/user-footer', null, true)
+ 3 APPPATH\Views\tourist\rent.php(119): CodeIgniter\View\View->include('layout/user-footer')
+ 4 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\motor-rental\\app\\Views\\tourist\\rent.php')
+ 5 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('tourist/rent', [], true)
+ 7 APPPATH\Controllers\TouristController.php(47): view('tourist/rent', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TouristController->rent()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TouristController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-24 14:10:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:10:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:10:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:10:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:10:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:10:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:10:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:10:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:10:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:10:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:10:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:10:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:39:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:40:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:40:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:40:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:40:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:40:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:41:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:41:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:41:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:41:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:41:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:45:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:45:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:45:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:45:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:46:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:46:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:46:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:46:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:47:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:48:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:48:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:48:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:48:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:49:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:49:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:49:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:49:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:49:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:49:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:49:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:49:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:49:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:49:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:50:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:50:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:50:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:50:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:51:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:51:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:51:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:52:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:54:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:54:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:55:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:55:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:55:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:55:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:55:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:55:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 14:56:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-24 15:02:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
